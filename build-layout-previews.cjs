@@ -6,7 +6,7 @@ const magick='C:/Program Files/ImageMagick-7.1.2-Q16-HDRI/magick.exe';
 for(const page of ['index','collection']){
  let h=fs.readFileSync(path.join(dir,page+'.html'),'utf8');
  h=h.replace(/<meta http-equiv="Content-Security-Policy"[^>]*>/,'').replace(/<script\b[\s\S]*?<\/script>/g,'').replace(/<noscript>[\s\S]*?<\/noscript>/g,'').replace(/<section id="ageGate"[\s\S]*?<\/section>/,'').replace('class="age-locked"','class=""');
- h=h.replace(/<video[^>]*>[\s\S]*?<\/video>/,'<img class="hero-image" src="hero-poster.jpg" alt="">');
+ h=h.replace(/<video[^>]*>[\s\S]*?<\/video>/,'<img class="hero-image" src="hero-poster.webp" alt="">');
  h=h.replace(/<link rel="stylesheet" href="([^"?]+)(?:\?[^"]*)?">/g,(_,name)=>'<style>'+fs.readFileSync(path.join(dir,name),'utf8')+'</style>');
  const sources=[...new Set([...h.matchAll(/<img[^>]*src="([^"]+)"/g)].map(m=>m[1]))];
  for(const src of sources){

@@ -1,0 +1,48 @@
+/* Approved text colour across all language versions. SVG artwork retains its palette. */
+:root{--white:#fff;--muted:#fff}
+/* Inherit accent colours through reveal spans; keep body copy white. */
+body :is(p,li,dt,dd,figcaption,label,legend,input,textarea,select){color:#fff}
+body .editorial-word-mask,body .editorial-word{color:inherit}
+body :is(.eyebrow,.text-link,.hero-proof strong,.city-number,.accent-whisky){color:var(--gold)}
+body .counter-digit,body .counter-reel,body .counter-reel>span{color:inherit}
+body :is(button,.button,.icon-button,.back-top){color:var(--gold)}
+body .languages button[aria-pressed="true"]{color:#fff}
+body .button.solid{background:var(--gold);color:var(--bg)}
+body .button.solid:hover{background:#d7bf86}
+body .button.solid :is(span,svg){color:inherit}
+.philosophy-phrase{display:block}
+.home-philosophy>div{min-width:0}
+.home-philosophy h2{font-size:clamp(32px,3vw,56px);line-height:1.12;text-wrap:balance;overflow-wrap:normal}
+.home-invitation-closing{color:#fff!important}
+@media(max-width:720px){.home-philosophy h2{font-size:clamp(32px,7vw,48px)}}
+.counter-digit{display:inline-block;height:1em;line-height:1;overflow:hidden;vertical-align:baseline;width:.58em;text-align:center}
+.counter-reel{display:block;will-change:transform}
+.counter-reel>span{display:block;height:1em;line-height:1;overflow:hidden}
+.city-number.counter-ready{line-height:1.15;font-variant-numeric:tabular-nums}
+@media(prefers-reduced-motion:reduce){.counter-reel{will-change:auto}}
+/* Compact footer: brand and credit left, navigation right. */
+body>footer{display:grid;grid-template-columns:minmax(205px,1fr) minmax(0,2fr);grid-template-areas:"brand nav" "credit privacy" "bottom bottom";align-items:center;gap:6px 28px;padding:18px 6% 12px;border:0;background:var(--bg)}
+body>footer>.wordmark{grid-area:brand;justify-self:start;margin:0;gap:10px;font-size:19px}
+body>footer>.wordmark .brand-symbol{width:40px;height:40px}
+body>footer>.wordmark .brand-name>span{font-size:7px}
+body>footer>p{grid-area:credit;margin:0;align-self:start}
+body>footer>.footer-nav{grid-area:nav;justify-content:flex-end;align-self:center;padding:0;gap:5px 18px}
+body>footer>.privacy-links{grid-area:privacy;position:static;display:flex;flex-direction:row;justify-content:flex-end;gap:5px 16px;margin:0;padding:0;background:transparent;border:0}
+body>footer>.privacy-links button{min-height:28px}
+body>footer>.footer-bottom{grid-area:bottom;margin-top:4px;padding-top:7px}
+body>footer:before,body>footer:after{display:none}
+body :is(h1,h2,h3,h4,h5,h6,.theme-name){text-transform:none}
+body h1 em,body h2 em,body h3 em{font-style:italic}
+@media(max-width:850px){body>footer{grid-template-columns:1fr;grid-template-areas:"brand" "credit" "nav" "privacy" "bottom";gap:6px;padding:14px 7% 10px}body>footer>.footer-nav,body>footer>.privacy-links{justify-content:flex-start;display:flex}}
+
+body>main, body>main>:last-child{border-bottom:0}
+body>main{background-color:#111310}
+body>main[tabindex="-1"]:focus{outline:none}
+body .theme-trigger :is(.theme-name,.programme-subtitle){color:var(--white)}
+body .theme-trigger:is(:hover,:focus-visible) .theme-name{color:var(--gold)}
+
+@media(max-width:720px),(pointer:coarse){
+  body .author-gallery-footer .author-step,
+  body .lightbox-nav{display:none}
+  #lightbox{touch-action:pan-y pinch-zoom}
+}

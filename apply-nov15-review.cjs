@@ -1,0 +1,12 @@
+const fs=require('node:fs'),vm=require('node:vm');
+const dir='github-pages/',file=dir+'home-data.js';
+const labels={en:'Where OM is based.',de:'Wo OM zu Hause ist.',uk:'Де базується OM.',fr:'Le pays où OM est établi.',it:'Dove ha sede OM.'};
+let data=fs.readFileSync(file,'utf8').replace(/\n\/\/ OM base labels start[\s\S]*?\/\/ OM base labels end\n?/g,'');
+data+='\n// OM base labels start\n'+Object.entries(labels).map(([lang,label])=>`homeCopy.${lang}.proofs[3][1]=${JSON.stringify(label)};`).join('\n')+'\n// OM base labels end\n';
+fs.writeFileSync(file,data);
+const c={};vm.runInNewContext(fs.readFileSync(dir+'locale-data.js','utf8')+fs.readFileSync(dir+'page-data.js','utf8')+data+fs.readFileSync(dir+'home-render.js','utf8')+';globalThis.fragments=homeFragments("en");',c);
+let h=fs.readFileSync(dir+'index.html','utf8');
+for(const [id,key] of [['homePhilosophyCopy','philosophy'],['homeInvitationCopy','invitation']])h=h.replace(new RegExp(`(<div[^>]*id="${id}"[^>]*>)[\\s\\S]*?(</div>)`),'$1'+c.fragments[key]+'$2');
+h=h.replace(/(<div class="home-credentials" id="homeCredentials">)[\s\S]*?(<\/div>\s*<section)/,'$1'+c.fragments.proofs+'$2');
+fs.writeFileSync(dir+'index.html',h);
+console.log('Applied OM base labels, semantic philosophy lines and gold Whisky accents');

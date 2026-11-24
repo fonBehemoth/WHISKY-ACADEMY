@@ -37,9 +37,6 @@ main img:not(.amber-canvas){transition:transform .65s ease;transform-origin:cent
  .founder .founder-photo,.home-founder .founder-photo{height:auto;min-height:0;align-self:start}
  .founder .founder-photo img,.home-founder .founder-photo img{display:block;width:100%;height:auto;min-height:0;max-height:none;object-fit:contain}
  .home-philosophy>img{height:auto;max-height:none;aspect-ratio:auto}
- .tasting-photo-grid button{height:auto;aspect-ratio:auto;background:transparent}
- .tasting-photo-grid img{display:block;width:100%;height:auto;max-height:none}
- .new-collection-grid .gallery-item{background:transparent}
  .author-gallery-image{background:transparent}
  .linkwood-art{height:auto;aspect-ratio:auto}
  .linkwood-art img{display:block;width:100%;height:auto;max-height:none}

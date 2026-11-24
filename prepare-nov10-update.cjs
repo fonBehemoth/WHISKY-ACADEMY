@@ -4,7 +4,7 @@ const magick='C:/Program Files/ImageMagick-7.1.2-Q16-HDRI/magick.exe';
 const convert=(input,file,size)=>{const r=spawnSync(magick,[input,'-auto-orient','-resize',size,'-strip','-quality','83','github-pages/'+file],{encoding:'utf8'});if(r.status)throw Error(r.stderr);const [width,height]=spawnSync(magick,['identify','-format','%w %h','github-pages/'+file],{encoding:'utf8'}).stdout.split(' ').map(Number);return {source:path.basename(input),file,width,height,bytes:fs.statSync('github-pages/'+file).size}};
 const photos=['АВТОР/Dressing_person_in_blazer_42060164_2K.jpg','АВТОР/Новая папка/IMG_3011_1_01.jpg','АВТОР/Новая папка/IMG_3026_1_01.jpg','АВТОР/Новая папка/IMG_3032_1_01.jpg','АВТОР/ротари_1.jpg'];
 fs.writeFileSync('assets/author-gallery-manifest.json',JSON.stringify(photos.map((p,i)=>convert(path.join(source,p),`author-slide-20261110-0${i+1}.webp`,'1600x1200>')),null,2));
-const tasting=fs.readdirSync(path.join(source,'ДЕГУСТАЦИИ')).filter(x=>/\.jpg$/i.test(x)).sort();
+const tasting=fs.readdirSync(path.join(source,'ДЕГУСТАЦИИ')).filter(x=>/\.webp$/i.test(x)).sort();
 fs.writeFileSync('assets/tasting-gallery-manifest.json',JSON.stringify(tasting.map((p,i)=>convert(path.join(source,'ДЕГУСТАЦИИ',p),`tasting-20261110-0${i+1}.webp`,'1280x1000>')),null,2));
 let svg=fs.readFileSync(path.join(source,'ЛОГО/LOGO__008.svg'),'utf8');if(/<script\b|<foreignObject\b|\son\w+\s*=|(?:href|src)\s*=\s*["'](?:https?:|data:|javascript:)/i.test(svg))throw Error('Unsafe SVG');svg=svg.replace(/<!DOCTYPE[\s\S]*?>/,'');fs.writeFileSync('assets/brand-symbol-008.svg',svg);fs.writeFileSync('github-pages/brand-symbol-008.svg',svg);
 const data=require('./home-copy.cjs');

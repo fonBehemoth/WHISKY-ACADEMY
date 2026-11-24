@@ -81,7 +81,7 @@
         "letterbox": false,
         "nh": 1024,
         "nw": 1536,
-        "src": "founder-blue-blazer.jpg",
+        "src": "founder-blue-blazer.webp",
         "w": 323
       },
       {
@@ -90,7 +90,7 @@
         "letterbox": false,
         "nh": 720,
         "nw": 536,
-        "src": "linkwood-promo-poster.jpg",
+        "src": "linkwood-promo-poster.webp",
         "w": 321
       }
     ],
@@ -106,7 +106,7 @@
         "letterbox": false,
         "nh": 1024,
         "nw": 1536,
-        "src": "founder-blue-blazer.jpg",
+        "src": "founder-blue-blazer.webp",
         "w": 323
       }
     ],
@@ -361,7 +361,7 @@
         "letterbox": false,
         "nh": 720,
         "nw": 536,
-        "src": "linkwood-promo-poster.jpg",
+        "src": "linkwood-promo-poster.webp",
         "w": 321
       }
     ],
@@ -377,7 +377,7 @@
         "letterbox": false,
         "nh": 640,
         "nw": 352,
-        "src": "linkwood-film-poster.jpg",
+        "src": "linkwood-film-poster.webp",
         "w": 323
       },
       {
@@ -386,7 +386,7 @@
         "letterbox": false,
         "nh": 1536,
         "nw": 1024,
-        "src": "linkwood-front.jpg",
+        "src": "linkwood-front.webp",
         "w": 303
       },
       {
@@ -395,7 +395,7 @@
         "letterbox": false,
         "nh": 1484,
         "nw": 1060,
-        "src": "linkwood-back.jpg",
+        "src": "linkwood-back.webp",
         "w": 303
       },
       {
@@ -404,7 +404,7 @@
         "letterbox": false,
         "nh": 1536,
         "nw": 1024,
-        "src": "linkwood-design-board.jpg",
+        "src": "linkwood-design-board.webp",
         "w": 303
       },
       {
@@ -413,7 +413,7 @@
         "letterbox": false,
         "nh": 1536,
         "nw": 1024,
-        "src": "linkwood-early-label.jpg",
+        "src": "linkwood-early-label.webp",
         "w": 303
       }
     ],
@@ -507,7 +507,7 @@
         "letterbox": false,
         "nh": 1024,
         "nw": 1536,
-        "src": "founder-blue-blazer.jpg",
+        "src": "founder-blue-blazer.webp",
         "w": 297
       },
       {
@@ -516,7 +516,7 @@
         "letterbox": false,
         "nh": 720,
         "nw": 536,
-        "src": "linkwood-promo-poster.jpg",
+        "src": "linkwood-promo-poster.webp",
         "w": 295
       }
     ],
@@ -532,7 +532,7 @@
         "letterbox": false,
         "nh": 1024,
         "nw": 1536,
-        "src": "founder-blue-blazer.jpg",
+        "src": "founder-blue-blazer.webp",
         "w": 297
       }
     ],
@@ -787,7 +787,7 @@
         "letterbox": false,
         "nh": 720,
         "nw": 536,
-        "src": "linkwood-promo-poster.jpg",
+        "src": "linkwood-promo-poster.webp",
         "w": 295
       }
     ],
@@ -803,7 +803,7 @@
         "letterbox": false,
         "nh": 640,
         "nw": 352,
-        "src": "linkwood-film-poster.jpg",
+        "src": "linkwood-film-poster.webp",
         "w": 297
       },
       {
@@ -812,7 +812,7 @@
         "letterbox": false,
         "nh": 1536,
         "nw": 1024,
-        "src": "linkwood-front.jpg",
+        "src": "linkwood-front.webp",
         "w": 277
       },
       {
@@ -821,7 +821,7 @@
         "letterbox": false,
         "nh": 1484,
         "nw": 1060,
-        "src": "linkwood-back.jpg",
+        "src": "linkwood-back.webp",
         "w": 277
       },
       {
@@ -830,7 +830,7 @@
         "letterbox": false,
         "nh": 1536,
         "nw": 1024,
-        "src": "linkwood-design-board.jpg",
+        "src": "linkwood-design-board.webp",
         "w": 277
       },
       {
@@ -839,7 +839,7 @@
         "letterbox": false,
         "nh": 1536,
         "nw": 1024,
-        "src": "linkwood-early-label.jpg",
+        "src": "linkwood-early-label.webp",
         "w": 277
       }
     ],
@@ -933,7 +933,7 @@
         "letterbox": false,
         "nh": 1024,
         "nw": 1536,
-        "src": "founder-blue-blazer.jpg",
+        "src": "founder-blue-blazer.webp",
         "w": 357
       },
       {
@@ -942,7 +942,7 @@
         "letterbox": false,
         "nh": 720,
         "nw": 536,
-        "src": "linkwood-promo-poster.jpg",
+        "src": "linkwood-promo-poster.webp",
         "w": 329
       }
     ],
@@ -958,7 +958,7 @@
         "letterbox": false,
         "nh": 1024,
         "nw": 1536,
-        "src": "founder-blue-blazer.jpg",
+        "src": "founder-blue-blazer.webp",
         "w": 357
       }
     ],
@@ -1213,7 +1213,7 @@
         "letterbox": false,
         "nh": 720,
         "nw": 536,
-        "src": "linkwood-promo-poster.jpg",
+        "src": "linkwood-promo-poster.webp",
         "w": 329
       }
     ],
@@ -1229,7 +1229,7 @@
         "letterbox": false,
         "nh": 640,
         "nw": 352,
-        "src": "linkwood-film-poster.jpg",
+        "src": "linkwood-film-poster.webp",
         "w": 352
       },
       {
@@ -1238,7 +1238,7 @@
         "letterbox": false,
         "nh": 1536,
         "nw": 1024,
-        "src": "linkwood-front.jpg",
+        "src": "linkwood-front.webp",
         "w": 337
       },
       {
@@ -1247,7 +1247,7 @@
         "letterbox": false,
         "nh": 1484,
         "nw": 1060,
-        "src": "linkwood-back.jpg",
+        "src": "linkwood-back.webp",
         "w": 337
       },
       {
@@ -1256,7 +1256,7 @@
         "letterbox": false,
         "nh": 1536,
         "nw": 1024,
-        "src": "linkwood-design-board.jpg",
+        "src": "linkwood-design-board.webp",
         "w": 337
       },
       {
@@ -1265,7 +1265,7 @@
         "letterbox": false,
         "nh": 1536,
         "nw": 1024,
-        "src": "linkwood-early-label.jpg",
+        "src": "linkwood-early-label.webp",
         "w": 337
       }
     ],

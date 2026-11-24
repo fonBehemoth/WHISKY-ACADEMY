@@ -1,0 +1,1 @@
+(()=>{const lang=new URLSearchParams(location.search).get('lang');document.documentElement.lang=['en','de','uk','fr','it','ru'].includes(lang)?lang:'en';document.querySelectorAll('.legal-languages a').forEach(a=>{if(a.lang===document.documentElement.lang)a.setAttribute('aria-current','page')})})();

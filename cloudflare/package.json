@@ -1,0 +1,1 @@
+{"name":"om-whisky-admin","private":true,"type":"module","scripts":{"build":"node build.mjs","dev":"wrangler dev","deploy":"npm run build && wrangler deploy","test":"node --test test/*.test.mjs"},"devDependencies":{"jsdom":"^31.0.1","wrangler":"^4.0.0"},"allowScripts":{"esbuild@0.28.2":true,"workerd@1.20261113.1":true}}

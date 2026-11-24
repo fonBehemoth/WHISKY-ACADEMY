@@ -35,3 +35,32 @@ whiskyTopics[14].it=["Una storia di Whisky inaspettata","Esplorate lo sviluppo d
 whiskyTopics[15].fr=["L’Orient peut-il défier le monde traditionnel du Whisky ?","Les Whiskies japonais, indiens et taïwanais peuvent-ils rivaliser avec les grands noms d’Écosse et d’Irlande ?","Une dégustation comparative au-delà de la réputation et de la géographie.","Explorez les différences dans le verre et laissez les Whiskies parler d’eux-mêmes."];
 whiskyTopics[15].it=["L’Oriente può sfidare il mondo tradizionale del Whisky?","I Whisky giapponesi, indiani e taiwanesi possono competere con i grandi nomi della Scozia e dell’Irlanda?","Una degustazione comparativa che va oltre la reputazione e la geografia.","Esplorate le differenze nel bicchiere e lasciate che i Whisky parlino da soli."];
 // Five-language translations end
+
+const russianTopicDescriptions=["До того как Виски стал предметом коллекционирования, его продавали в аптеках и связывали с лечебными средствами. Разбираем, как его назначали и рекламировали и чем исторические представления отличаются от современных научных данных.","Внимательная дегустация начинается с паузы. Сравниваем ароматы и вкусы нескольких Виски и наблюдаем, как на восприятие влияют время, вода и внимание.","За каждой бутылкой стоят решения о производстве, бренде, цене и каналах продаж. Разбираем, как сформировалась индустрия и какие интересы определяют её развитие.","Рассматриваем вклад женщин в историю Виски и их роль в современном производстве, купажировании и развитии брендов.","Исследуем связи между Виски, верой и обычаями. Смотрим на то, как религиозные сообщества и нормы влияли на отношение к производству и употреблению крепких напитков.","История Виски связана с налогами, законами, торговлей и дипломатией. Обсуждаем, как политические решения меняли индустрию и жизнь производителей.","Знакомимся с историями известных людей и их связью с Виски. Обсуждаем, как публичный образ, личный вкус и коммерческие партнёрства влияли на популярность отдельных брендов.","Исследуем исторические связи Виски с масонством, клубными традициями и символами. Сопоставляем документированные свидетельства с легендами.","Сравниваем исторические шотландские и ирландские купажи 1960–1980-х годов. Обсуждаем подбор солодовых компонентов и влияние купажирования на текстуру, глубину и послевкусие.","Учимся читать этикетки и сверять заявления о происхождении, возрасте и производстве. Разбираем, как оформлению и легендам удаётся влиять на ожидания от Виски.","Изучаем историю японского Виски, связь с шотландской традицией и подходы японских производителей к дистилляции, выдержке и купажированию.","Сравниваем индийские релизы и обсуждаем, как климат, производство и выдержка формируют их характер.","Знакомимся с тайваньским Виски и рассматриваем влияние местного климата, технологий и выбора бочек на профиль релизов.","Сравниваем европейские Виски за пределами Шотландии и Ирландии. Обсуждаем местное зерно, бочки и влияние региональных традиций.","Рассматриваем развитие Виски в Израиле и то, как климат, выбор бочек и местные условия отражаются на созревании и характере напитка.","Сопоставляем Виски из азиатских стран с традиционными образцами. Обсуждаем, как новые регионы производства меняют представление о мировом Виски."];
+whiskyTopics.forEach((topic,index)=>{topic.ru=[["От аптечных полок до современной науки","Искусство внимательной дегустации","Деньги, власть и бизнес за бутылкой","Роль женщин в мировой индустрии Виски","Вера и традиции","Власть и дипломатия","Что пьют знаменитости","Братство и символы","Исторические шотландские и ирландские купажи","Этикетки, легенды и факты","Традиции, точность и инновации","Другой мир Виски","Новая сила в мире Виски","За пределами Шотландии и Ирландии","Неожиданная история Виски","Как Восток меняет мир Виски"][index],russianTopicDescriptions[index]]});
+
+// Programme subtitles, 2026-11-20
+whiskyTopics["0"]["en"]["0"]="Historical Claims and Modern Evidence";
+whiskyTopics["0"]["de"]["0"]="Historische Heilversprechen und heutige Forschung";
+whiskyTopics["0"]["uk"]["0"]="Історичні твердження й сучасні докази";
+whiskyTopics["0"]["fr"]["0"]="Affirmations historiques et données actuelles";
+whiskyTopics["0"]["it"]["0"]="Affermazioni storiche ed evidenze moderne";
+whiskyTopics["0"]["ru"]["0"]="Исторические утверждения и современные данные";
+whiskyTopics["3"]["en"]["0"]="Women Shaping Whisky: Makers, Leaders and Innovators";
+whiskyTopics["3"]["de"]["0"]="Frauen, die den Whisky prägen: Handwerk, Führung und Innovation";
+whiskyTopics["3"]["uk"]["0"]="Жінки, які формують світ віскі: майстрині, лідерки й новаторки";
+whiskyTopics["3"]["fr"]["0"]="Les femmes qui façonnent le whisky : savoir-faire, direction et innovation";
+whiskyTopics["3"]["it"]["0"]="Le donne che plasmano il whisky: produzione, leadership e innovazione";
+whiskyTopics["3"]["ru"]["0"]="Женщины, которые меняют мир виски: мастера, руководители и новаторы";
+whiskyTopics["6"]["en"]["0"]="Whisky and Celebrity Culture";
+whiskyTopics["6"]["de"]["0"]="Whisky und Prominentenkultur";
+whiskyTopics["6"]["uk"]["0"]="Віскі й культура знаменитостей";
+whiskyTopics["6"]["fr"]["0"]="Le whisky et la culture des célébrités";
+whiskyTopics["6"]["it"]["0"]="Whisky e cultura delle celebrità";
+whiskyTopics["6"]["ru"]["0"]="Виски и культура знаменитостей";
+whiskyTopics["7"]["en"]["0"]="Freemasonry and Whisky: Historical Evidence and Context";
+whiskyTopics["7"]["de"]["0"]="Freimaurerei und Whisky: historische Belege und Kontext";
+whiskyTopics["7"]["uk"]["0"]="Масонство й віскі: історичні свідчення та контекст";
+whiskyTopics["7"]["fr"]["0"]="Franc-maçonnerie et whisky : sources et contexte historique";
+whiskyTopics["7"]["it"]["0"]="Massoneria e whisky: testimonianze e contesto storico";
+whiskyTopics["7"]["ru"]["0"]="Масонство и виски: исторические свидетельства и контекст";

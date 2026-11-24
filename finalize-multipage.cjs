@@ -24,4 +24,7 @@ require('./apply-new-collection.cjs');
 require('./apply-tasting-gallery.cjs');
 require('./apply-five-languages.cjs');
 require('./apply-nov11-interactions.cjs');
+require('./apply-nov15-review.cjs');
+require('./apply-nov14-review.cjs');
+require('./apply-nov16-editorial.cjs');
 require('./version-site.cjs');
